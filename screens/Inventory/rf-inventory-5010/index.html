@@ -1,0 +1,2026 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Technical documentation for RF SAP Personas scripts">
+      
+      
+      
+      
+        <link rel="prev" href="../../../files/rf-00-core-unit/">
+      
+      
+        <link rel="next" href="../rf-inventory-5100/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Inventory 5010 - RF SAP Personas Technical Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#inventory-5010" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../../.." title="RF SAP Personas Technical Documentation" class="md-header__button md-logo" aria-label="RF SAP Personas Technical Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RF SAP Personas Technical Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Inventory 5010
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-label="Chuyển sang giao diện tối"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Chuyển sang giao diện tối" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="cyan"  aria-label="Chuyển sang giao diện sáng"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Chuyển sang giao diện sáng" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tổng quan
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../files/rf-00-core-unit/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Kiến trúc
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Màn hình
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../workflows/inbound/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Quy trình
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="RF SAP Personas Technical Documentation" class="md-nav__button md-logo" aria-label="RF SAP Personas Technical Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    RF SAP Personas Technical Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tổng quan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kiến trúc
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kiến trúc
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../files/rf-00-core-unit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RF Core Script
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Màn hình
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Màn hình
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inventory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory 5010
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory 5010
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-muc-ich-man-hinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mục đích màn hình
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tom-tat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Tóm tắt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-luong-xu-ly-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Luồng xử lý chính
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-du-lieu-au-vao-au-ra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Dữ liệu đầu vào / đầu ra
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-cac-hamchuc-nang-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Các hàm/chức năng chính
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Các hàm/chức năng chính">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#isinventory5010screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isInventory5010Screen()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinventory5010visiblehus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInventory5010VisibleHus()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renderinventory5010qtyoverlayrows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        renderInventory5010QtyOverlay(rows)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#requestinventory5010qtyoverlayrenderrows-tag-delayms-loadseq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        requestInventory5010QtyOverlayRender(rows, tag, delayMs, loadSeq)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinventory5010qtyoverlayrerenderrows-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInventory5010QtyOverlayRerender(rows, tag)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#loadinventory5010qtyoverlay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        loadInventory5010QtyOverlay()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinventory5010qtyoverlayload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInventory5010QtyOverlayLoad()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinventory5010qtyoverlaytest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInventory5010QtyOverlay.test()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinventory5010qtyoverlayrun" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInventory5010QtyOverlay.run()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cach-cac-ham-phoi-hop-voi-nhau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cách các hàm phối hợp với nhau
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rf-inventory-5100/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory 5100
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Outbound
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Outbound/rf-outbound-0502/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0502
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Outbound/rf-outbound-0503/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0503
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Outbound/rf-outbound-0301/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0301
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Outbound/rf-outbound-0430/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0430
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Outbound/rf-outbound-final-confirm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound Final Confirm
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inbound
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Inbound/rf-inbound-0302/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0302
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Inbound/rf-inbound-0601/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0601
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Inbound/rf-inbound-0702/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0702
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Inbound/rf-inbound-0703/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0703
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inquiry
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inquiry-0201/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry 0201
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inquiry-0301/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry 0301
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quy trình
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quy trình
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workflows/inbound/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workflows/outbound/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-muc-ich-man-hinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mục đích màn hình
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tom-tat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Tóm tắt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-luong-xu-ly-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Luồng xử lý chính
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-du-lieu-au-vao-au-ra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Dữ liệu đầu vào / đầu ra
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-cac-hamchuc-nang-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Các hàm/chức năng chính
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Các hàm/chức năng chính">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#isinventory5010screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isInventory5010Screen()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinventory5010visiblehus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInventory5010VisibleHus()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renderinventory5010qtyoverlayrows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        renderInventory5010QtyOverlay(rows)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#requestinventory5010qtyoverlayrenderrows-tag-delayms-loadseq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        requestInventory5010QtyOverlayRender(rows, tag, delayMs, loadSeq)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinventory5010qtyoverlayrerenderrows-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInventory5010QtyOverlayRerender(rows, tag)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#loadinventory5010qtyoverlay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        loadInventory5010QtyOverlay()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinventory5010qtyoverlayload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInventory5010QtyOverlayLoad()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinventory5010qtyoverlaytest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInventory5010QtyOverlay.test()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinventory5010qtyoverlayrun" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInventory5010QtyOverlay.run()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cach-cac-ham-phoi-hop-voi-nhau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cách các hàm phối hợp với nhau
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="inventory-5010">Inventory 5010<a class="headerlink" href="#inventory-5010" title="Permanent link">&para;</a></h1>
+<h2 id="1-muc-ich-man-hinh">1. Mục đích màn hình<a class="headerlink" href="#1-muc-ich-man-hinh" title="Permanent link">&para;</a></h2>
+<p>Màn hình <strong>Inventory 5010</strong> hỗ trợ người dùng kiểm kê bằng cách hiển thị Quantity và đơn vị tính bên cạnh từng HU đang có trên màn hình. Chương trình lấy thông tin này từ <strong>API</strong> — dịch vụ đọc dữ liệu HU từ hệ thống phía sau — mà không thay đổi dữ liệu kiểm kê trong SAP.</p>
+<blockquote>
+<p><strong>HU (Handling Unit):</strong> mã nhận diện của kiện hàng hoặc đơn vị đóng gói.
+<strong>UOM (Unit of Measure):</strong> đơn vị tính, ví dụ <code>EA</code>, <code>BOX</code> hoặc <code>PC</code>.</p>
+</blockquote>
+<h2 id="2-tom-tat">2. Tóm tắt<a class="headerlink" href="#2-tom-tat" title="Permanent link">&para;</a></h2>
+<p>Sau khi nhận diện màn hình 5010, chương trình chờ SAP hoàn tất việc sắp xếp giao diện rồi tìm các HU đang hiển thị. Mỗi HU được tạm hiển thị <code>0 DVT</code>, sau đó cập nhật bằng Quantity/UOM do API trả về. Phần thông tin bổ sung được tự điều chỉnh vị trí và được xóa khi người dùng rời màn hình.</p>
+<h2 id="3-luong-xu-ly-chinh">3. Luồng xử lý chính<a class="headerlink" href="#3-luong-xu-ly-chinh" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Kiểm tra màn hình hiện tại có phải Inventory 5010 hay không.</li>
+<li>Chờ 800 ms để SAP ổn định vị trí các ô.</li>
+<li>Tìm các HU đang hiển thị và vị trí tương ứng.</li>
+<li>Hiển thị tạm <code>0 DVT</code> bên cạnh từng HU.</li>
+<li>Gọi API riêng cho từng HU.</li>
+<li>Cập nhật Quantity/UOM khi có kết quả hợp lệ.</li>
+<li>Gom các kết quả API trả về gần nhau để giảm số lần vẽ lại.</li>
+<li>Thử căn chỉnh lại vị trí sau 80, 250 và 600 ms.</li>
+<li>Bỏ qua kết quả cũ hoặc xóa phần hiển thị nếu người dùng đã rời màn hình.</li>
+</ol>
+<h2 id="4-du-lieu-au-vao-au-ra">4. Dữ liệu đầu vào / đầu ra<a class="headerlink" href="#4-du-lieu-au-vao-au-ra" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Loại</th>
+<th>Tên dữ liệu</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nhận diện</td>
+<td><code>INV_RFHU_5010</code></td>
+<td>Ô HU chính dùng để nhận biết màn hình 5010</td>
+</tr>
+<tr>
+<td>Đầu vào</td>
+<td><code>HU_PREFIX_5010</code></td>
+<td>Các ô chứa HU trong danh sách kiểm kê</td>
+</tr>
+<tr>
+<td>Vị trí</td>
+<td><code>HU_STATUS_PREFIX_5010</code></td>
+<td>Điểm tham chiếu để đặt Quantity/UOM</td>
+</tr>
+<tr>
+<td>Đầu ra</td>
+<td><code>quantity</code>, <code>uom</code></td>
+<td>Quantity và đơn vị tính hiển thị cạnh từng HU</td>
+</tr>
+<tr>
+<td>Giá trị chờ</td>
+<td><code>0 DVT</code></td>
+<td>Nội dung tạm khi API chưa có kết quả</td>
+</tr>
+<tr>
+<td>Dữ liệu kiểm tra</td>
+<td><code>RF_INV_5010_QTY_TRACE</code></td>
+<td>Tối đa 80 bản ghi hỗ trợ tìm lỗi</td>
+</tr>
+<tr>
+<td>Vị trí đã lưu</td>
+<td><code>RF_INV_5010_QTY_OVERLAY_POS_PDA</code></td>
+<td>Vị trí gần nhất trên màn hình hẹp</td>
+</tr>
+<tr>
+<td>Vị trí đã lưu</td>
+<td><code>RF_INV_5010_QTY_OVERLAY_POS_DESKTOP</code></td>
+<td>Vị trí gần nhất trên màn hình rộng</td>
+</tr>
+</tbody>
+</table>
+<p>Phần Quantity/UOM là <strong>overlay</strong>, tức thành phần được đặt thêm lên giao diện nhưng không sửa màn hình SAP gốc.</p>
+<h2 id="5-cac-hamchuc-nang-chinh">5. Các hàm/chức năng chính<a class="headerlink" href="#5-cac-hamchuc-nang-chinh" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Hàm</th>
+<th>Việc nó làm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>isInventory5010Screen()</code></td>
+<td>Kiểm tra người dùng có đang ở màn hình 5010 hay không</td>
+</tr>
+<tr>
+<td><code>getInventory5010VisibleHus()</code></td>
+<td>Tìm các HU đang hiển thị và vị trí của chúng</td>
+</tr>
+<tr>
+<td><code>renderInventory5010QtyOverlay()</code></td>
+<td>Hiển thị Quantity/UOM cạnh từng HU</td>
+</tr>
+<tr>
+<td><code>requestInventory5010QtyOverlayRender()</code></td>
+<td>Gom nhiều yêu cầu cập nhật thành một lần hiển thị</td>
+</tr>
+<tr>
+<td><code>scheduleInventory5010QtyOverlayRerender()</code></td>
+<td>Hẹn các lần căn chỉnh lại vị trí</td>
+</tr>
+<tr>
+<td><code>loadInventory5010QtyOverlay()</code></td>
+<td>Điều phối việc tìm HU, gọi API và cập nhật kết quả</td>
+</tr>
+<tr>
+<td><code>scheduleInventory5010QtyOverlayLoad()</code></td>
+<td>Chờ SAP ổn định trước khi bắt đầu tải</td>
+</tr>
+<tr>
+<td><code>handlerInventory5010QtyOverlay.test()</code></td>
+<td>Kiểm tra handler có phù hợp với màn hình hiện tại không</td>
+</tr>
+<tr>
+<td><code>handlerInventory5010QtyOverlay.run()</code></td>
+<td>Khởi động luồng hiển thị Quantity/UOM</td>
+</tr>
+<tr>
+<td><code>removeOldQtyOverlay()</code></td>
+<td>Xóa các ô Quantity/UOM cũ</td>
+</tr>
+<tr>
+<td><code>removeOldInvDebugPanel()</code></td>
+<td>Xóa bảng kiểm tra Inventory cũ</td>
+</tr>
+<tr>
+<td><code>traceInventory5010Qty()</code></td>
+<td>Ghi lại quá trình quét HU, gọi API và hiển thị</td>
+</tr>
+<tr>
+<td><code>callHuApiAsync()</code></td>
+<td>Gọi API mà không làm đứng màn hình trong lúc chờ</td>
+</tr>
+<tr>
+<td><code>formatQty()</code></td>
+<td>Chuyển Quantity sang dạng dễ đọc</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Handler:</strong> nhóm hàm dùng để nhận diện và xử lý một màn hình cụ thể.
+<strong>Render:</strong> tạo hoặc cập nhật phần hiển thị trên màn hình.</p>
+</blockquote>
+<h4 id="isinventory5010screen"><code>isInventory5010Screen()</code><a class="headerlink" href="#isinventory5010screen" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được gọi trước khi bắt đầu tải dữ liệu và trước mỗi lần cập nhật giao diện.</li>
+<li>Hàm kiểm tra các ô đặc trưng của Inventory 5010.</li>
+<li>Trả về <code>true</code> khi tìm thấy ít nhất một dấu hiệu phù hợp.</li>
+<li>Kết quả giúp ngăn dữ liệu của 5010 xuất hiện trên màn hình khác.</li>
+</ul>
+<h4 id="getinventory5010visiblehus"><code>getInventory5010VisibleHus()</code><a class="headerlink" href="#getinventory5010visiblehus" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Tìm HU từ các ô SAP và từ nội dung đang hiển thị trên trang.</li>
+<li>Mỗi HU chỉ được thêm một lần, kể cả khi được tìm thấy từ nhiều nguồn.</li>
+<li>Với từng HU, hàm lưu mã HU, ID ô và điểm tham chiếu vị trí.</li>
+<li>Quantity và UOM ban đầu được đặt thành <code>0</code> và <code>DVT</code>.</li>
+<li>Danh sách kết quả được chuyển cho phần hiển thị và phần gọi API.</li>
+</ul>
+<h4 id="renderinventory5010qtyoverlayrows"><code>renderInventory5010QtyOverlay(rows)</code><a class="headerlink" href="#renderinventory5010qtyoverlayrows" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Nhận danh sách HU kèm Quantity/UOM và tạo phần hiển thị tương ứng.</li>
+<li>Trước khi vẽ, hàm xóa các ô cũ và kiểm tra người dùng vẫn đang ở màn hình 5010.</li>
+<li>Vị trí được ưu tiên theo ô trạng thái, ô HU hoặc vị trí tốt gần nhất đã lưu.</li>
+<li>Kích thước và khoảng cách được điều chỉnh theo màn hình PDA hoặc Desktop.</li>
+<li>Hàm không hiển thị một dòng nếu chưa xác định được vị trí phù hợp.</li>
+</ul>
+<h4 id="requestinventory5010qtyoverlayrenderrows-tag-delayms-loadseq"><code>requestInventory5010QtyOverlayRender(rows, tag, delayMs, loadSeq)</code><a class="headerlink" href="#requestinventory5010qtyoverlayrenderrows-tag-delayms-loadseq" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được gọi khi một hoặc nhiều kết quả API vừa cập nhật danh sách HU.</li>
+<li>Hàm hủy yêu cầu hiển thị trước và chỉ giữ yêu cầu mới nhất.</li>
+<li>Sau khoảng chờ, chương trình kiểm tra lần tải còn hợp lệ và người dùng vẫn ở 5010.</li>
+<li>Nếu hợp lệ, hàm gọi <code>renderInventory5010QtyOverlay()</code>.</li>
+<li>Cơ chế này giúp tránh vẽ lại liên tục khi nhiều API trả kết quả gần nhau.</li>
+</ul>
+<h4 id="scheduleinventory5010qtyoverlayrerenderrows-tag"><code>scheduleInventory5010QtyOverlayRerender(rows, tag)</code><a class="headerlink" href="#scheduleinventory5010qtyoverlayrerenderrows-tag" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Hẹn hiển thị lại sau 80, 250 và 600 ms.</li>
+<li>Mục đích là căn lại Quantity/UOM khi SAP thay đổi vị trí các ô chậm.</li>
+<li>Các lần hẹn cũ được hủy trước khi tạo lịch mới.</li>
+<li>Mỗi lần chạy đều kiểm tra màn hình và số nhận diện của lần tải.</li>
+<li>Nếu người dùng đã rời 5010, phần hiển thị cũ được xóa.</li>
+</ul>
+<h4 id="loadinventory5010qtyoverlay"><code>loadInventory5010QtyOverlay()</code><a class="headerlink" href="#loadinventory5010qtyoverlay" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Là hàm chính điều phối quá trình tải Quantity/UOM.</li>
+<li>Hàm tìm các HU, hiển thị <code>0 DVT</code> và gọi API riêng cho từng HU.</li>
+<li>Khi API trả kết quả hợp lệ, Quantity được định dạng và UOM được cập nhật vào đúng dòng.</li>
+<li>Nếu API lỗi hoặc không tìm thấy HU, giá trị tạm được giữ nguyên.</li>
+<li>Hàm bỏ qua kết quả nếu một lần tải mới đã bắt đầu hoặc người dùng không còn ở màn hình 5010.</li>
+<li>Trả về <code>true</code> khi đã tìm thấy HU và bắt đầu tải dữ liệu.</li>
+</ul>
+<h4 id="scheduleinventory5010qtyoverlayload"><code>scheduleInventory5010QtyOverlayLoad()</code><a class="headerlink" href="#scheduleinventory5010qtyoverlayload" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được gọi khi handler bắt đầu xử lý màn hình.</li>
+<li>Hàm chờ 800 ms để SAP hoàn tất việc tải và sắp xếp giao diện.</li>
+<li>Mỗi lần gọi được gắn một số nhận diện riêng.</li>
+<li>Sau thời gian chờ, chỉ lần tải mới nhất được phép tiếp tục.</li>
+<li>Khi đủ điều kiện, hàm gọi <code>loadInventory5010QtyOverlay()</code>.</li>
+</ul>
+<h4 id="handlerinventory5010qtyoverlaytest"><code>handlerInventory5010QtyOverlay.test()</code><a class="headerlink" href="#handlerinventory5010qtyoverlaytest" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được phần điều phối gọi để kiểm tra màn hình hiện tại.</li>
+<li>Hàm chuyển việc nhận diện cho <code>isInventory5010Screen()</code>.</li>
+<li>Trả về <code>true</code> khi màn hình phù hợp.</li>
+<li>Kết quả quyết định <code>handlerInventory5010QtyOverlay.run()</code> có được thực thi hay không.</li>
+</ul>
+<h4 id="handlerinventory5010qtyoverlayrun"><code>handlerInventory5010QtyOverlay.run()</code><a class="headerlink" href="#handlerinventory5010qtyoverlayrun" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được gọi sau khi <code>test()</code> xác nhận đúng màn hình.</li>
+<li>Hàm không gọi API ngay mà gọi <code>scheduleInventory5010QtyOverlayLoad()</code>.</li>
+<li>Việc chờ trước khi tải giúp giảm nguy cơ tìm sai vị trí HU.</li>
+<li>Các bước quét HU, gọi API và hiển thị được thực hiện sau khoảng chờ.</li>
+</ul>
+<h3 id="cach-cac-ham-phoi-hop-voi-nhau">Cách các hàm phối hợp với nhau<a class="headerlink" href="#cach-cac-ham-phoi-hop-voi-nhau" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Phần điều phối gọi <code>handlerInventory5010QtyOverlay.test()</code> để nhận diện màn hình.</li>
+<li>Nếu <code>test()</code> trả về <code>true</code>, <code>handlerInventory5010QtyOverlay.run()</code> được thực thi.</li>
+<li><code>run()</code> gọi <code>scheduleInventory5010QtyOverlayLoad()</code> và chờ SAP ổn định.</li>
+<li>Sau thời gian chờ, <code>loadInventory5010QtyOverlay()</code> gọi <code>getInventory5010VisibleHus()</code>.</li>
+<li>Danh sách HU được chuyển cho <code>renderInventory5010QtyOverlay()</code> để hiển thị <code>0 DVT</code>.</li>
+<li><code>loadInventory5010QtyOverlay()</code> gọi <code>callHuApiAsync()</code> cho từng HU.</li>
+<li>Khi có kết quả, <code>requestInventory5010QtyOverlayRender()</code> gom các cập nhật và vẽ lại.</li>
+<li><code>scheduleInventory5010QtyOverlayRerender()</code> tiếp tục căn chỉnh vị trí trong các lần thử ngắn.</li>
+<li><code>removeOldQtyOverlay()</code> được dùng trước khi vẽ lại hoặc khi người dùng rời màn hình.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

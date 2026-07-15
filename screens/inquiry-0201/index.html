@@ -1,0 +1,2267 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Technical documentation for RF SAP Personas scripts">
+      
+      
+      
+      
+        <link rel="prev" href="../Inbound/rf-inbound-0703/">
+      
+      
+        <link rel="next" href="../inquiry-0301/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Inquiry 0201 - RF SAP Personas Technical Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#inquiry-0201" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../.." title="RF SAP Personas Technical Documentation" class="md-header__button md-logo" aria-label="RF SAP Personas Technical Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RF SAP Personas Technical Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Inquiry 0201
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-label="Chuyển sang giao diện tối"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Chuyển sang giao diện tối" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="cyan"  aria-label="Chuyển sang giao diện sáng"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Chuyển sang giao diện sáng" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tổng quan
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../files/rf-00-core-unit/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Kiến trúc
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../Inventory/rf-inventory-5010/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Màn hình
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../workflows/inbound/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Quy trình
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="RF SAP Personas Technical Documentation" class="md-nav__button md-logo" aria-label="RF SAP Personas Technical Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    RF SAP Personas Technical Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tổng quan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kiến trúc
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kiến trúc
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../files/rf-00-core-unit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RF Core Script
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Màn hình
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Màn hình
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inventory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inventory/rf-inventory-5010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory 5010
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inventory/rf-inventory-5100/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory 5100
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Outbound
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Outbound/rf-outbound-0502/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0502
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Outbound/rf-outbound-0503/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0503
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Outbound/rf-outbound-0301/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0301
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Outbound/rf-outbound-0430/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound 0430
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Outbound/rf-outbound-final-confirm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound Final Confirm
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inbound
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inbound/rf-inbound-0302/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0302
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inbound/rf-inbound-0601/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0601
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inbound/rf-inbound-0702/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0702
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inbound/rf-inbound-0703/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound 0703
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inquiry
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry 0201
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry 0201
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-muc-ich-man-hinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mục đích màn hình
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tom-tat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Tóm tắt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-luong-xu-ly-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Luồng xử lý chính
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-du-lieu-au-vao-au-ra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Dữ liệu đầu vào / đầu ra
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-cac-hamchuc-nang-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Các hàm/chức năng chính
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Các hàm/chức năng chính">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fillinquiry0201fromapidatahuvalue-apidata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        fillInquiry0201FromApiData(huValue, apiData)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ensureinquiry0201filledreason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ensureInquiry0201Filled(reason)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201ensurefillreason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201EnsureFill(reason)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clearinquiry0201fieldshuvalue-reason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clearInquiry0201Fields(huValue, reason)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinquiry0201displaydataapiresult" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInquiry0201DisplayData(apiResult)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinquiry0201displayrowsapiresult-saprows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInquiry0201DisplayRows(apiResult, sapRows)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinquiry0201visibleproductrows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInquiry0201VisibleProductRows()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renderinquiry0201productoverlayrows-displaydata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        renderInquiry0201ProductOverlay(rows, displayData)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201productoverlayrerenderrows-displaydata-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201ProductOverlayRerender(rows, displayData, tag)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#loadinquiry0201productoverlayapiresult" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        loadInquiry0201ProductOverlay(apiResult)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201productoverlayloadapiresult-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201ProductOverlayLoad(apiResult, tag)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#callinquiry0201huapiasynchuvalue-ondone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        callInquiry0201HuApiAsync(huValue, onDone)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201autofillretries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201AutoFillRetries()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinquiry0201test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInquiry0201.test()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinquiry0201run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInquiry0201.run()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cach-cac-ham-phoi-hop-voi-nhau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cách các hàm phối hợp với nhau
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../inquiry-0301/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inquiry 0301
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quy trình
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quy trình
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workflows/inbound/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbound
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workflows/outbound/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outbound
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-muc-ich-man-hinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mục đích màn hình
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tom-tat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Tóm tắt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-luong-xu-ly-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Luồng xử lý chính
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-du-lieu-au-vao-au-ra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Dữ liệu đầu vào / đầu ra
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-cac-hamchuc-nang-chinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Các hàm/chức năng chính
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Các hàm/chức năng chính">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fillinquiry0201fromapidatahuvalue-apidata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        fillInquiry0201FromApiData(huValue, apiData)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ensureinquiry0201filledreason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ensureInquiry0201Filled(reason)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201ensurefillreason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201EnsureFill(reason)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clearinquiry0201fieldshuvalue-reason" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clearInquiry0201Fields(huValue, reason)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinquiry0201displaydataapiresult" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInquiry0201DisplayData(apiResult)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinquiry0201displayrowsapiresult-saprows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInquiry0201DisplayRows(apiResult, sapRows)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getinquiry0201visibleproductrows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        getInquiry0201VisibleProductRows()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#renderinquiry0201productoverlayrows-displaydata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        renderInquiry0201ProductOverlay(rows, displayData)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201productoverlayrerenderrows-displaydata-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201ProductOverlayRerender(rows, displayData, tag)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#loadinquiry0201productoverlayapiresult" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        loadInquiry0201ProductOverlay(apiResult)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201productoverlayloadapiresult-tag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201ProductOverlayLoad(apiResult, tag)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#callinquiry0201huapiasynchuvalue-ondone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        callInquiry0201HuApiAsync(huValue, onDone)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scheduleinquiry0201autofillretries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scheduleInquiry0201AutoFillRetries()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinquiry0201test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInquiry0201.test()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handlerinquiry0201run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        handlerInquiry0201.run()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cach-cac-ham-phoi-hop-voi-nhau" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cách các hàm phối hợp với nhau
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="inquiry-0201">Inquiry 0201<a class="headerlink" href="#inquiry-0201" title="Permanent link">&para;</a></h1>
+<h2 id="1-muc-ich-man-hinh">1. Mục đích màn hình<a class="headerlink" href="#1-muc-ich-man-hinh" title="Permanent link">&para;</a></h2>
+<p>Màn hình <strong>Inquiry 0201</strong> dùng để tra cứu thông tin tồn kho theo HU. Chương trình gọi <strong>API</strong> — dịch vụ lấy dữ liệu từ hệ thống phía sau — rồi điền Quantity, đơn vị tính và Batch vào các ô SAP Screen Personas.</p>
+<p>Ngoài ra, màn hình hiển thị thêm thông tin bên cạnh từng dòng Product và tự khôi phục dữ liệu nếu SAP làm mất giá trị sau khi cập nhật giao diện.</p>
+<h2 id="2-tom-tat">2. Tóm tắt<a class="headerlink" href="#2-tom-tat" title="Permanent link">&para;</a></h2>
+<p>Khi nhận diện đúng màn hình, chương trình đọc HU, chuẩn hóa mã và gọi API tra cứu. Kết quả được dùng để điền các ô Personas, đồng thời tạo <strong>overlay</strong> — phần hiển thị bổ sung đặt trên giao diện SAP — cho các dòng Product đang nhìn thấy. Các lần kiểm tra và hiển thị lại được hẹn tự động để dữ liệu vẫn đúng sau khi SAP tải lại màn hình.</p>
+<h2 id="3-luong-xu-ly-chinh">3. Luồng xử lý chính<a class="headerlink" href="#3-luong-xu-ly-chinh" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Kiểm tra màn hình hiện tại có phải Inquiry 0201 hay không.</li>
+<li>Tìm ô HU và đọc mã HU đang hiển thị.</li>
+<li>Nếu HU trống hoặc thay đổi, dọn dữ liệu cũ và trạng thái của lần tra cứu trước.</li>
+<li>Chuẩn hóa HU dạng số về độ dài 20 ký tự.</li>
+<li>Gọi API bằng HU đã chuẩn hóa; thử lại bằng HU ban đầu khi cần.</li>
+<li>Chuẩn bị dữ liệu Quantity, UOM và Batch từ kết quả API.</li>
+<li>Điền dữ liệu vào các ô Personas và lưu thông tin cần dùng lại.</li>
+<li>Tìm các dòng Product đang hiển thị, ghép với dữ liệu API và tạo phần hiển thị bổ sung.</li>
+<li>Hẹn nhiều lần kiểm tra, điền lại và căn chỉnh vị trí sau khi SAP cập nhật.</li>
+<li>Bỏ qua kết quả cũ nếu HU hoặc màn hình đã thay đổi.</li>
+</ol>
+<h2 id="4-du-lieu-au-vao-au-ra">4. Dữ liệu đầu vào / đầu ra<a class="headerlink" href="#4-du-lieu-au-vao-au-ra" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Loại</th>
+<th>Dữ liệu</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Đầu vào</td>
+<td>HU hiện tại</td>
+<td>Mã HU dùng để tra cứu tồn kho</td>
+</tr>
+<tr>
+<td>Đầu vào API</td>
+<td>HU đã chuẩn hóa hoặc HU ban đầu</td>
+<td>Giá trị được gửi đến API</td>
+</tr>
+<tr>
+<td>Dữ liệu API</td>
+<td>Quantity</td>
+<td>Số lượng tồn kho</td>
+</tr>
+<tr>
+<td>Dữ liệu API</td>
+<td>UOM</td>
+<td>Đơn vị tính của Quantity</td>
+</tr>
+<tr>
+<td>Dữ liệu API</td>
+<td>Batch</td>
+<td>Mã lô hàng</td>
+</tr>
+<tr>
+<td>Dữ liệu API</td>
+<td>Các dòng Product</td>
+<td>Dùng để ghép với sản phẩm đang hiển thị trên SAP</td>
+</tr>
+<tr>
+<td>Đầu ra màn hình</td>
+<td>Các ô Personas</td>
+<td>Nhận Quantity, UOM và Batch</td>
+</tr>
+<tr>
+<td>Đầu ra bổ sung</td>
+<td>Overlay theo dòng Product</td>
+<td>Hiển thị Quantity và Batch cạnh sản phẩm tương ứng</td>
+</tr>
+<tr>
+<td>Dữ liệu tạm</td>
+<td>HU, kết quả API và trạng thái xử lý</td>
+<td>Dùng để chống gọi lặp và khôi phục dữ liệu sau khi SAP cập nhật</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>sessionStorage</strong> là bộ nhớ tạm của trình duyệt trong phiên SAP hiện tại.</p>
+<p>⚠️ Cần xác minh lại với source code / BA: tên chính xác của các ô Personas, cấu trúc kết quả API, quy tắc ghép Product và những dữ liệu cụ thể được lưu tạm.</p>
+</blockquote>
+<h2 id="5-cac-hamchuc-nang-chinh">5. Các hàm/chức năng chính<a class="headerlink" href="#5-cac-hamchuc-nang-chinh" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Hàm</th>
+<th>Việc nó làm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>traceInquiry0201(tag, data)</code></td>
+<td>Ghi lại quá trình xử lý Inquiry 0201</td>
+</tr>
+<tr>
+<td><code>setInquiry0201Text(id, value)</code></td>
+<td>Điền dữ liệu vào ô Personas bằng cách mạnh hơn thông thường</td>
+</tr>
+<tr>
+<td><code>fillInquiry0201FromApiData(huValue, apiData)</code></td>
+<td>Điền Quantity, UOM và Batch từ dữ liệu API</td>
+</tr>
+<tr>
+<td><code>ensureInquiry0201Filled(reason)</code></td>
+<td>Kiểm tra và khôi phục dữ liệu bị mất sau khi SAP cập nhật</td>
+</tr>
+<tr>
+<td><code>scheduleInquiry0201EnsureFill(reason)</code></td>
+<td>Hẹn nhiều lần kiểm tra lại các ô đã điền</td>
+</tr>
+<tr>
+<td><code>clearInquiry0201Fields(huValue, reason)</code></td>
+<td>Xóa hoặc đưa các ô về trạng thái ban đầu</td>
+</tr>
+<tr>
+<td><code>getInquiry0201HuControl()</code></td>
+<td>Tìm ô HU bằng ID đầy đủ hoặc phần cuối của ID</td>
+</tr>
+<tr>
+<td><code>getInquiry0201HuText()</code></td>
+<td>Đọc HU hiện tại</td>
+</tr>
+<tr>
+<td><code>isInquiry0201Screen()</code></td>
+<td>Kiểm tra màn hình hiện tại có phải Inquiry 0201 hay không</td>
+</tr>
+<tr>
+<td><code>removeOldInquiry0201Overlay()</code></td>
+<td>Xóa phần hiển thị bổ sung cũ</td>
+</tr>
+<tr>
+<td><code>getInquiry0201DisplayData(apiResult)</code></td>
+<td>Chuẩn bị kết quả API để hiển thị</td>
+</tr>
+<tr>
+<td><code>getInquiry0201DisplayRows(apiResult, sapRows)</code></td>
+<td>Ghép dữ liệu API với các dòng SAP</td>
+</tr>
+<tr>
+<td><code>getInquiry0201VisibleProductRows()</code></td>
+<td>Tìm các dòng Product đang nhìn thấy</td>
+</tr>
+<tr>
+<td><code>renderInquiry0201ProductOverlay(rows, displayData)</code></td>
+<td>Hiển thị Quantity và Batch bên cạnh từng Product</td>
+</tr>
+<tr>
+<td><code>scheduleInquiry0201ProductOverlayRerender(rows, displayData, tag)</code></td>
+<td>Hẹn hiển thị lại khi vị trí giao diện thay đổi</td>
+</tr>
+<tr>
+<td><code>loadInquiry0201ProductOverlay(apiResult)</code></td>
+<td>Chuẩn bị và tạo phần hiển thị từ kết quả API</td>
+</tr>
+<tr>
+<td><code>scheduleInquiry0201ProductOverlayLoad(apiResult, tag)</code></td>
+<td>Hẹn lần hiển thị bổ sung đầu tiên</td>
+</tr>
+<tr>
+<td><code>normalizeInquiry0201HandlingUnitNumber(huValue)</code></td>
+<td>Chuẩn hóa HU dạng số về 20 ký tự</td>
+</tr>
+<tr>
+<td><code>callInquiry0201HuApiAsync(huValue, onDone)</code></td>
+<td>Gọi API theo HU đã chuẩn hóa và thử lại khi cần</td>
+</tr>
+<tr>
+<td><code>scheduleInquiry0201AutoFillRetries()</code></td>
+<td>Thử chạy lại phần tự điền sau khi SAP cập nhật</td>
+</tr>
+<tr>
+<td><code>handlerInquiry0201.test()</code></td>
+<td>Kiểm tra màn hình Inquiry 0201</td>
+</tr>
+<tr>
+<td><code>handlerInquiry0201.run()</code></td>
+<td>Điều phối dữ liệu tạm, API, việc điền ô và phần hiển thị</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Handler:</strong> nhóm hàm chịu trách nhiệm nhận diện và xử lý một màn hình cụ thể.
+<strong>Async:</strong> cách gọi API không làm màn hình bị đứng trong lúc chờ kết quả.</p>
+</blockquote>
+<h4 id="fillinquiry0201fromapidatahuvalue-apidata"><code>fillInquiry0201FromApiData(huValue, apiData)</code><a class="headerlink" href="#fillinquiry0201fromapidatahuvalue-apidata" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được gọi sau khi API trả về dữ liệu hợp lệ cho HU hiện tại.</li>
+<li>Hàm lấy Quantity, UOM và Batch từ kết quả tra cứu rồi điền vào các ô Personas.</li>
+<li><code>huValue</code> giúp liên kết dữ liệu nhận được với HU đã gửi yêu cầu.</li>
+<li>Việc điền có thể sử dụng <code>setInquiry0201Text()</code> để xử lý các ô khó ghi theo cách thông thường.</li>
+<li>Dữ liệu đã điền là cơ sở cho các lần kiểm tra khôi phục sau khi SAP cập nhật.</li>
+</ul>
+<blockquote>
+<p>⚠️ Cần xác minh lại với source code / BA: các trường API bắt buộc và cách hiển thị khi Quantity, UOM hoặc Batch bị thiếu.</p>
+</blockquote>
+<h4 id="ensureinquiry0201filledreason"><code>ensureInquiry0201Filled(reason)</code><a class="headerlink" href="#ensureinquiry0201filledreason" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Kiểm tra các ô Quantity, UOM và Batch sau khi SAP tải lại hoặc thay đổi giao diện.</li>
+<li>Nếu giá trị đã điền bị mất, hàm sử dụng dữ liệu đã lưu để khôi phục.</li>
+<li>Tham số <code>reason</code> dùng để ghi nhận lý do kiểm tra, chẳng hạn sau khi API hoàn tất hoặc sau một lần refresh.</li>
+<li>Hàm chỉ nên khôi phục khi HU hiện tại vẫn khớp với dữ liệu đã tra cứu.</li>
+<li>Kết quả giúp người dùng không phải chờ hoặc thao tác lại khi SAP xóa nội dung trên màn hình.</li>
+</ul>
+<h4 id="scheduleinquiry0201ensurefillreason"><code>scheduleInquiry0201EnsureFill(reason)</code><a class="headerlink" href="#scheduleinquiry0201ensurefillreason" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Tạo các lần hẹn gọi <code>ensureInquiry0201Filled()</code> sau khi dữ liệu được điền.</li>
+<li>Cơ chế này phù hợp với trường hợp SAP cập nhật màn hình nhiều lần trong thời gian ngắn.</li>
+<li>Mỗi lần chạy cần kiểm tra lại màn hình và HU hiện tại trước khi khôi phục.</li>
+<li>Các lần hẹn cũ có thể được thay thế hoặc bỏ qua khi một lượt xử lý mới bắt đầu.</li>
+<li>Hàm này ảnh hưởng đến độ ổn định của dữ liệu hiển thị, không thay đổi nội dung API.</li>
+</ul>
+<blockquote>
+<p>⚠️ Cần xác minh lại với source code / BA: số lần thử và khoảng thời gian giữa các lần kiểm tra.</p>
+</blockquote>
+<h4 id="clearinquiry0201fieldshuvalue-reason"><code>clearInquiry0201Fields(huValue, reason)</code><a class="headerlink" href="#clearinquiry0201fieldshuvalue-reason" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được gọi khi HU bị xóa, HU thay đổi hoặc dữ liệu hiện tại không còn phù hợp.</li>
+<li>Hàm đưa các ô Personas về trạng thái ban đầu và xóa phần hiển thị cũ liên quan.</li>
+<li><code>huValue</code> có thể dùng để xác định dữ liệu nào đang được dọn.</li>
+<li><code>reason</code> hỗ trợ ghi lại nguyên nhân dọn dữ liệu trong phần theo dõi.</li>
+<li>Việc dọn giúp kết quả của HU trước không xuất hiện cùng HU mới.</li>
+</ul>
+<h4 id="getinquiry0201displaydataapiresult"><code>getInquiry0201DisplayData(apiResult)</code><a class="headerlink" href="#getinquiry0201displaydataapiresult" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Nhận toàn bộ kết quả API và chuyển thành dữ liệu phù hợp để hiển thị.</li>
+<li>Hàm có thể chuẩn hóa Quantity, UOM, Batch và danh sách Product trước khi dựng giao diện.</li>
+<li>Kết quả trả về được <code>loadInquiry0201ProductOverlay()</code> hoặc hàm ghép dòng sử dụng.</li>
+<li>Phần xử lý này tách dữ liệu API khỏi logic xác định vị trí trên màn hình.</li>
+<li>Khi API thiếu dữ liệu, hàm dự kiến trả về cấu trúc rỗng hoặc giá trị mặc định an toàn.</li>
+</ul>
+<h4 id="getinquiry0201displayrowsapiresult-saprows"><code>getInquiry0201DisplayRows(apiResult, sapRows)</code><a class="headerlink" href="#getinquiry0201displayrowsapiresult-saprows" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Ghép dữ liệu đã tra cứu với các dòng Product hiện có trên SAP.</li>
+<li>Hàm nhận kết quả API và danh sách dòng SAP đang nhìn thấy.</li>
+<li>Việc ghép nhiều khả năng dựa trên Product hoặc thông tin nhận diện tương đương.</li>
+<li>Kết quả là danh sách các dòng đủ dữ liệu để hiển thị Quantity và Batch.</li>
+<li>Danh sách này được chuyển cho <code>renderInquiry0201ProductOverlay()</code>.</li>
+</ul>
+<blockquote>
+<p>⚠️ Cần xác minh lại với source code / BA: trường dùng làm khóa ghép và cách xử lý khi một Product xuất hiện nhiều dòng.</p>
+</blockquote>
+<h4 id="getinquiry0201visibleproductrows"><code>getInquiry0201VisibleProductRows()</code><a class="headerlink" href="#getinquiry0201visibleproductrows" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Quét màn hình để tìm các dòng Product đang hiển thị.</li>
+<li>Với mỗi dòng, hàm dự kiến lưu giá trị Product và thông tin vị trí cần thiết.</li>
+<li>Kết quả không phụ thuộc trực tiếp vào API mà phản ánh bố cục SAP tại thời điểm quét.</li>
+<li>Danh sách được dùng để ghép với dữ liệu API trước khi tạo overlay.</li>
+<li>Hàm có thể được chạy lại khi SAP thay đổi số dòng hoặc vị trí các trường.</li>
+</ul>
+<h4 id="renderinquiry0201productoverlayrows-displaydata"><code>renderInquiry0201ProductOverlay(rows, displayData)</code><a class="headerlink" href="#renderinquiry0201productoverlayrows-displaydata" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Tạo phần hiển thị Quantity và Batch bên cạnh các dòng Product phù hợp.</li>
+<li>Trước khi vẽ, hàm cần loại bỏ overlay cũ để tránh chồng nhiều lớp giao diện.</li>
+<li><code>rows</code> cung cấp vị trí trên SAP, còn <code>displayData</code> cung cấp nội dung cần hiển thị.</li>
+<li>Hàm chỉ nên cập nhật khi người dùng vẫn ở Inquiry 0201.</li>
+<li>Kết quả giúp người dùng xem nhanh tồn kho theo từng Product mà không thay đổi màn hình SAP gốc.</li>
+</ul>
+<h4 id="scheduleinquiry0201productoverlayrerenderrows-displaydata-tag"><code>scheduleInquiry0201ProductOverlayRerender(rows, displayData, tag)</code><a class="headerlink" href="#scheduleinquiry0201productoverlayrerenderrows-displaydata-tag" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Hẹn hiển thị lại overlay khi vị trí các dòng SAP có thể chưa ổn định.</li>
+<li>Mỗi lần chạy dùng lại dữ liệu đã chuẩn bị thay vì gọi API mới.</li>
+<li>Tham số <code>tag</code> hỗ trợ phân biệt nguyên nhân hoặc giai đoạn hiển thị lại.</li>
+<li>Trước khi vẽ, hàm cần kiểm tra màn hình, HU và lượt xử lý còn hợp lệ.</li>
+<li>Các lần hiển thị cũ nên bị bỏ qua khi HU mới được tra cứu.</li>
+</ul>
+<blockquote>
+<p>⚠️ Cần xác minh lại với source code / BA: số lần hiển thị lại và thời gian chờ cụ thể.</p>
+</blockquote>
+<h4 id="loadinquiry0201productoverlayapiresult"><code>loadInquiry0201ProductOverlay(apiResult)</code><a class="headerlink" href="#loadinquiry0201productoverlayapiresult" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Là hàm chính chuẩn bị phần hiển thị bổ sung sau khi API có kết quả.</li>
+<li>Hàm lấy các dòng Product đang nhìn thấy và chuẩn hóa dữ liệu API.</li>
+<li>Sau đó, dữ liệu được ghép thành các dòng phù hợp để hiển thị.</li>
+<li>Kết quả được chuyển cho <code>renderInquiry0201ProductOverlay()</code>.</li>
+<li>Hàm cũng có thể khởi động các lần căn chỉnh lại vị trí sau lần hiển thị đầu tiên.</li>
+</ul>
+<h4 id="scheduleinquiry0201productoverlayloadapiresult-tag"><code>scheduleInquiry0201ProductOverlayLoad(apiResult, tag)</code><a class="headerlink" href="#scheduleinquiry0201productoverlayloadapiresult-tag" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Hẹn lần tải overlay đầu tiên thay vì vẽ ngay khi API vừa trả kết quả.</li>
+<li>Khoảng chờ cho phép SAP hoàn tất việc tạo và sắp xếp các dòng Product.</li>
+<li>Khi đến thời điểm chạy, hàm kiểm tra kết quả API vẫn thuộc HU hiện tại.</li>
+<li>Nếu hợp lệ, hàm gọi <code>loadInquiry0201ProductOverlay()</code>.</li>
+<li><code>tag</code> được dùng để theo dõi nguyên nhân tạo yêu cầu hiển thị.</li>
+</ul>
+<h4 id="callinquiry0201huapiasynchuvalue-ondone"><code>callInquiry0201HuApiAsync(huValue, onDone)</code><a class="headerlink" href="#callinquiry0201huapiasynchuvalue-ondone" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Nhận HU cần tra cứu và phần xử lý tiếp theo qua <code>onDone</code>.</li>
+<li>Hàm chuẩn hóa HU dạng số trước khi gửi yêu cầu tồn kho.</li>
+<li>Nếu kết quả không phù hợp và HU đã bị thay đổi khi chuẩn hóa, hàm có thể thử lại bằng HU ban đầu.</li>
+<li>Kết quả cuối cùng được chuyển cho <code>onDone</code> để điền ô và tạo overlay.</li>
+<li>Cách gọi bất đồng bộ giúp màn hình tiếp tục hoạt động trong lúc chờ API.</li>
+</ul>
+<blockquote>
+<p>⚠️ Cần xác minh lại với source code / BA: điều kiện chính xác để thử lại bằng HU ban đầu và cách chọn kết quả cuối cùng.</p>
+</blockquote>
+<h4 id="scheduleinquiry0201autofillretries"><code>scheduleInquiry0201AutoFillRetries()</code><a class="headerlink" href="#scheduleinquiry0201autofillretries" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Hẹn chạy lại phần tự điền sau các lần SAP cập nhật màn hình.</li>
+<li>Hàm bổ sung cho <code>ensureInquiry0201Filled()</code> khi các ô Personas xuất hiện chậm hoặc bị tạo lại.</li>
+<li>Mỗi lần thử cần dùng dữ liệu của đúng HU hiện tại.</li>
+<li>Quá trình thử lại nên dừng khi dữ liệu đã được điền hoặc người dùng rời màn hình.</li>
+<li>Hàm không cần gọi lại API nếu kết quả phù hợp đã được lưu.</li>
+</ul>
+<blockquote>
+<p>⚠️ Cần xác minh lại với source code / BA: hàm gọi trực tiếp <code>ensureInquiry0201Filled()</code> hay chạy lại một phần rộng hơn của luồng tự điền.</p>
+</blockquote>
+<h4 id="handlerinquiry0201test"><code>handlerInquiry0201.test()</code><a class="headerlink" href="#handlerinquiry0201test" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Được phần điều phối gọi trước khi chạy xử lý Inquiry 0201.</li>
+<li>Hàm kiểm tra các dấu hiệu đặc trưng của màn hình thông qua <code>isInquiry0201Screen()</code>.</li>
+<li>Trả về <code>true</code> khi màn hình phù hợp và <code>false</code> khi không phù hợp.</li>
+<li>Kết quả quyết định <code>handlerInquiry0201.run()</code> có được thực thi hay không.</li>
+</ul>
+<h4 id="handlerinquiry0201run"><code>handlerInquiry0201.run()</code><a class="headerlink" href="#handlerinquiry0201run" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Là hàm điều phối chính của màn hình Inquiry 0201.</li>
+<li>Hàm đọc HU, so sánh với trạng thái trước và dọn dữ liệu nếu HU đã thay đổi.</li>
+<li>Khi cần tra cứu, hàm quản lý trạng thái yêu cầu API để tránh gửi nhiều yêu cầu giống nhau.</li>
+<li>Sau khi có kết quả, hàm điền Quantity, UOM, Batch và lên lịch tạo overlay.</li>
+<li>Hàm đồng thời khởi động các lần kiểm tra, điền lại và hiển thị lại sau khi SAP cập nhật.</li>
+<li>Kết quả API cũ cần được bỏ qua nếu HU hiện tại không còn khớp.</li>
+</ul>
+<h3 id="cach-cac-ham-phoi-hop-voi-nhau">Cách các hàm phối hợp với nhau<a class="headerlink" href="#cach-cac-ham-phoi-hop-voi-nhau" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Phần điều phối gọi <code>handlerInquiry0201.test()</code>, hàm này dùng <code>isInquiry0201Screen()</code> để nhận diện màn hình.</li>
+<li>Khi nhận diện thành công, <code>handlerInquiry0201.run()</code> dùng <code>getInquiry0201HuText()</code> để đọc HU hiện tại.</li>
+<li><code>getInquiry0201HuText()</code> dựa vào <code>getInquiry0201HuControl()</code> để tìm đúng ô HU.</li>
+<li>Nếu HU trống hoặc thay đổi, <code>run()</code> gọi <code>clearInquiry0201Fields()</code> và <code>removeOldInquiry0201Overlay()</code>.</li>
+<li>Khi cần tra cứu, <code>run()</code> gọi <code>callInquiry0201HuApiAsync()</code>.</li>
+<li>Hàm API dùng <code>normalizeInquiry0201HandlingUnitNumber()</code> trước khi gửi yêu cầu và có thể thử lại bằng HU ban đầu.</li>
+<li>Khi API thành công, <code>fillInquiry0201FromApiData()</code> điền Quantity, UOM và Batch.</li>
+<li><code>scheduleInquiry0201EnsureFill()</code> và <code>scheduleInquiry0201AutoFillRetries()</code> kiểm tra lại các ô sau khi SAP cập nhật.</li>
+<li><code>scheduleInquiry0201ProductOverlayLoad()</code> gọi <code>loadInquiry0201ProductOverlay()</code> sau khi giao diện ổn định.</li>
+<li><code>loadInquiry0201ProductOverlay()</code> phối hợp <code>getInquiry0201VisibleProductRows()</code>, <code>getInquiry0201DisplayData()</code> và <code>getInquiry0201DisplayRows()</code>.</li>
+<li><code>renderInquiry0201ProductOverlay()</code> tạo phần hiển thị; <code>scheduleInquiry0201ProductOverlayRerender()</code> tiếp tục căn chỉnh nếu vị trí thay đổi.</li>
+<li><code>traceInquiry0201()</code> ghi lại các bước quan trọng trong toàn bộ quá trình.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
