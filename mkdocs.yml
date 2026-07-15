@@ -1,0 +1,70 @@
+site_name: RF SAP Personas Technical Documentation
+site_description: Technical documentation for RF SAP Personas scripts
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Chuyển sang giao diện tối
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Chuyển sang giao diện sáng
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Tổng quan: index.md
+  - Kiến trúc:
+      - RF Core Script: files/rf-00-core-unit.md
+  - Màn hình:
+      - Inventory:
+          - Inventory 5010: screens/Inventory/rf-inventory-5010.md
+          - Inventory 5100: screens/Inventory/rf-inventory-5100.md
+      - Outbound:
+          - Outbound 0502: screens/Outbound/rf-outbound-0502.md
+          - Outbound 0503: screens/Outbound/rf-outbound-0503.md
+          - Outbound 0301: screens/Outbound/rf-outbound-0301.md
+          - Outbound 0430: screens/Outbound/rf-outbound-0430.md
+          - Outbound Final Confirm: screens/Outbound/rf-outbound-final-confirm.md
+      - Inbound:
+          - Inbound 0302: screens/Inbound/rf-inbound-0302.md
+          - Inbound 0601: screens/Inbound/rf-inbound-0601.md
+          - Inbound 0702: screens/Inbound/rf-inbound-0702.md
+          - Inbound 0703: screens/Inbound/rf-inbound-0703.md
+      - Inquiry:
+          - Inquiry 0201: screens/inquiry-0201.md
+          - Inquiry 0301: screens/inquiry-0301.md
+  - Quy trình:
+      - Inbound: workflows/inbound.md
+      - Outbound: workflows/outbound.md
