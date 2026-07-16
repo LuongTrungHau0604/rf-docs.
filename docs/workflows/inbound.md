@@ -46,3 +46,83 @@ flowchart LR
 * Dữ liệu đóng gói phải được giữ qua các lần SAP refresh tại 0703 và chỉ được xóa sau khi đã rời màn hình.
 * Luồng hoàn tất sau 0601 chỉ hoạt động khi `RF_INBOUND_0601_PENDING` được một event hoặc phần xử lý khác tạo đúng thời điểm.
 * Khi người dùng vào trực tiếp một màn hình giữa luồng, cần kiểm tra context từ các bước trước có tồn tại hay không để tránh dùng dữ liệu cũ.
+
+## 6. Hình ảnh hướng dẫn thao tác
+
+### Bước 1: Kiểm tra thông tin đăng nhập
+
+Xác nhận **Warehouse Number**, **Resource** và **Default Device** trước khi bắt đầu quy trình.
+
+![Màn hình Inbound](../assets/images/00-inbound.png)
+
+### Bước 2: Chọn nhóm quy trình Inbound
+
+Chọn **03 Inbound Processes**.
+
+![Màn hình Inbound](../assets/images/01-inbound.png)
+
+### Bước 3: Chọn chức năng Receiving
+
+Chọn **02 Receiving of Handling Units**.
+
+![Chọn Receiving of Handling Units](../assets/images/02-inbound.png)
+
+### Bước 4: Chọn nhận HU theo Delivery
+
+Chọn **01 Rec. HU by Delivery**.
+
+![Chọn nhận HU theo Delivery](../assets/images/03-inbound.png)
+
+### Bước 5: Nhập Delivery
+
+Quét hoặc nhập mã **Delivery**.
+
+![Nhập Delivery](../assets/images/04-inbound.png)
+
+### Bước 6: Kiểm tra thông tin Inbound
+
+Kiểm tra thông tin Delivery trước khi tiếp tục.
+
+![Kiểm tra thông tin Inbound](../assets/images/05-inbound.png)
+
+### Bước 7: Quét HU
+
+Quét hoặc nhập mã **HU**.
+
+![Quét HU](../assets/images/06-inbound.png)
+
+### Bước 8: Nhập thông tin HU
+
+Nhập sản phẩm, số lượng và Batch, sau đó chọn **Pack**.
+
+![Nhập thông tin HU](../assets/images/07-inbound.png)
+
+### Bước 9: Điền quy cách đóng gói
+
+Kiểm tra Packaging Material và HU Type, sau đó chọn **Next**.
+
+![Điền quy cách đóng gói](../assets/images/08-inbound.png)
+
+### Bước 10: Kiểm tra thông tin Inbound và HU
+
+Kiểm tra lại thông tin Inbound và HU, sau đó chọn **Pack** để tiếp tục.
+
+![Kiểm tra thông tin Inbound và HU](../assets/images/09-inbound.png)
+
+### Bước 11: Ghi nhận Goods Receipt
+
+Chọn **PGr** và kiểm tra trạng thái **GR Posted**.
+
+![Ghi nhận Goods Receipt](../assets/images/10-inbound.png)
+
+### Bước 12: Tạo Warehouse Task
+
+Chọn **CrWT** và kiểm tra trạng thái **WT Created**.
+
+![Tạo Warehouse Task](../assets/images/11-inbound.png)
+
+### Bước 13: Nhập Destination Bin
+
+Nhập vị trí đích vào ô **Dest.Bin** để tiếp tục putaway.
+
+![Nhập Destination Bin](../assets/images/12-inbound.png)
